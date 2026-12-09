@@ -2,7 +2,8 @@
 
 Полноэкранный промо-лендинг экологической инициативы с вертикальным параллакс-слайдером, многослойной сценой и посимвольной анимацией заголовков.
 
-🔗 **[Открыть живое демо на GitHub Pages](https://d3k16.github.io/grow-tree/)**
+🔗 **[Открыть живое демо на GitHub Pages](https://d3k16.github.io/GROWTREE/)**
+
 
 ![Превью сайта](img/preview.jpg)
 
@@ -54,6 +55,6 @@
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone [https://github.com/D3K16/grow-tree.git](https://github.com/D3K16/grow-tree.git)
+   git clone https://github.com/D3K16/GROWTREE.git
    ```
 2. Откройте `index.html` через **Live Server** в VS Code или напрямую в браузере.
